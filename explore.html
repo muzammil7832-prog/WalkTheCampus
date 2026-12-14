@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Campus Explorer | WalkTheCampus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/explore.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body class="explore-body">
+  <div class="viewport">
+    <img id="campusImage" src="images/entrance.jpg" alt="Air University Campus View">
+    <div class="vignette"></div>
+
+    <div class="hud-panel hud-top-left">
+      <a href="index.html" class="hud-home-btn">&#8592; Home</a>
+      <div class="hud-brand-text">
+        <strong>WalkTheCampus</strong>
+        <span>Air University Islamabad</span>
+      </div>
+    </div>
+
+    <div class="hud-panel hud-top-center">
+      <div id="locationCounter" class="location-counter">Location 01 / 13</div>
+      <div id="locationTitle" class="location-title">Air University Entrance</div>
+    </div>
+
+    <div class="hud-panel hud-top-right">
+      <div class="minimap-header">
+        <span>MINI MAP</span>
+        <span>E-9 CAMPUS</span>
+      </div>
+      <div class="minimap-box">
+        <img src="images/campus-map.jpg" alt="Mini Campus Map">
+        <div id="playerDot" class="player-dot" style="left: 82%; top: 94%;"></div>
+      </div>
+      <a href="map.html" class="minimap-link">Open Full Campus Map &#8599;</a>
+    </div>
+
+    <button id="btnLeft" class="side-arrow arrow-left" onclick="moveDirection('left')">
+      <span class="arrow-icon">&#9664;</span>
+      <span>Turn Left</span>
+      <small class="dir-target" style="font-size:0.72rem; opacity:0.85;">-</small>
+    </button>
+
+    <button id="btnRight" class="side-arrow arrow-right" onclick="moveDirection('right')">
+      <span class="arrow-icon">&#9654;</span>
+      <span>Turn Right</span>
+      <small class="dir-target" style="font-size:0.72rem; opacity:0.85;">-</small>
+    </button>
+
+    <div class="hud-panel hud-bottom-left">
+      <div class="nearby-label">Nearby Ahead</div>
+      <div id="nearbyName" class="nearby-name">Admission &amp; Registration Block</div>
+      <div class="progress-bar-wrap">
+        <div id="progressFill" class="progress-bar-fill"></div>
+      </div>
+      <div id="progressText" class="progress-text">Discovered: 1 of 13 locations</div>
+    </div>
+
+    <div class="hud-panel hud-bottom-center">
+      <button id="btnBack" class="nav-btn" onclick="moveDirection('back')">&#8595; Turn Back</button>
+      <button id="btnForward" class="nav-btn forward-btn" onclick="moveDirection('forward')">&#8593; Walk Forward</button>
+    </div>
+
+    <div class="hud-panel hud-bottom-right">
+      <a id="exploreLocationBtn" href="location-details.html?id=entrance" class="explore-loc-btn">
+        Explore Location &#9432;
+      </a>
+      <div class="quick-links-row">
+        <a href="locations.html">Find Place</a>
+        <a href="about.html">Controls</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>

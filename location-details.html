@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Location Information | WalkTheCampus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+     <span class="brand-badge"><img src="images/logo.png" alt="WalkTheCampus — Air University Islamabad" height="52"></span>
+      <div>
+        <span class="brand-title">WalkTheCampus</span>
+        <span class="brand-sub">Air University Islamabad</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore Campus</a></li>
+      <li><a href="locations.html">Find a Place</a></li>
+      <li><a href="map.html">Campus Map</a></li>
+      <li><a href="about.html">About &amp; How to Play</a></li>
+      <li><span id="navVisitCounter" class="visit-pill">Discovered: 1 / 13</span></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="details-wrapper">
+      <img id="detailImage" class="details-banner" src="images/entrance.jpg" alt="Location Photo">
+      <div class="details-content">
+        <div class="details-header">
+          <div>
+            <span id="detailCategory" class="card-category">Category</span>
+            <h1 id="detailName">Location Name</h1>
+          </div>
+          <span id="detailNearby" class="visit-pill" style="background:#0a2240; color:#f5b800;">Nearby: -</span>
+        </div>
+
+        <p id="detailDescription" style="font-size:1.08rem; color:#334155;"></p>
+
+        <h3 style="margin-top:26px; color:#0a2240;">Facilities Available</h3>
+        <ul id="detailFacilities" class="facilities-list"></ul>
+
+        <div class="details-buttons">
+          <a id="backToCampusBtn" href="explore.html" class="btn btn-primary">&#8592; Back to Campus Walk</a>
+          <a id="exploreNearbyBtn" href="explore.html" class="btn btn-navy">Explore Nearby Location &#8594;</a>
+          <a href="locations.html" class="btn" style="background:#e2e8f0; color:#0a2240;">All Destinations</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>WalkTheCampus &mdash; Air University Islamabad Virtual Campus Simulator</footer>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id") || localStorage.getItem("wtc_current_location") || "entrance";
+      const loc = CAMPUS_LOCATIONS.find(item => item.id === id) || CAMPUS_LOCATIONS[0];
+
+      markLocationVisited(loc.id);
+
+      document.title = `${loc.name} | WalkTheCampus`;
+      document.getElementById("detailImage").src = loc.image;
+      document.getElementById("detailImage").alt = loc.name;
+      document.getElementById("detailCategory").textContent = loc.category;
+      document.getElementById("detailName").textContent = loc.name;
+      document.getElementById("detailNearby").textContent = `Nearby: ${loc.nearby}`;
+      document.getElementById("detailDescription").textContent = loc.fullDesc;
+
+      const listEl = document.getElementById("detailFacilities");
+      listEl.innerHTML = loc.facilities.map(item => `<li>${item}</li>`).join("");
+
+      document.getElementById("backToCampusBtn").href = `explore.html?start=${loc.id}`;
+      const nextStop = loc.forward || loc.right || loc.left || loc.back || "entrance";
+      document.getElementById("exploreNearbyBtn").href = `explore.html?start=${nextStop}`;
+    });
+  </script>
+</body>
+</html>

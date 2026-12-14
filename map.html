@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Campus Map | WalkTheCampus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-badge"><img src="images/logo.png" alt="WalkTheCampus — Air University Islamabad" height="52"></span>
+      <div>
+        <span class="brand-title">WalkTheCampus</span>
+        <span class="brand-sub">Air University Islamabad</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore Campus</a></li>
+      <li><a href="locations.html">Find a Place</a></li>
+      <li><a href="map.html" class="active">Campus Map</a></li>
+      <li><a href="about.html">About &amp; How to Play</a></li>
+      <li><span id="navVisitCounter" class="visit-pill">Discovered: 1 / 13</span></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Interactive Air University Campus Map</h1>
+      <p>Click any building marker on the E-9 Sector campus map to teleport directly to that viewpoint.</p>
+    </div>
+
+    <div class="map-container" style="max-width: 1120px;">
+      <img src="images/campus-map.jpg" alt="Air University Islamabad Campus Layout">
+
+      <a href="explore.html?start=entrance" class="map-marker" style="left: 82%; top: 94%;">1. Air University Entrance</a>
+      <a href="explore.html?start=admission" class="map-marker" style="left: 89%; top: 75%;">2. Admission &amp; Registration</a>
+      <a href="explore.html?start=library" class="map-marker" style="left: 83%; top: 62%;">3. Library &amp; Auditorium</a>
+      <a href="explore.html?start=main_cafe" class="map-marker" style="left: 88%; top: 48%;">4. Main Café</a>
+      <a href="explore.html?start=iaa" class="map-marker" style="left: 68%; top: 66%;">5. IAA</a>
+      <a href="explore.html?start=campus_cafe" class="map-marker" style="left: 50%; top: 54%;">6. Campus Café &amp; Huts</a>
+      <a href="explore.html?start=admin" class="map-marker" style="left: 37%; top: 62%;">7. Administration Block</a>
+      <a href="explore.html?start=sports_complex" class="map-marker" style="left: 21%; top: 82%;">8. Sports Complex</a>
+      <a href="explore.html?start=fcai" class="map-marker" style="left: 10%; top: 56%;">9. FCAI</a>
+      <a href="explore.html?start=a_block" class="map-marker" style="left: 25%; top: 48%;">10. A Block</a>
+      <a href="explore.html?start=b_block" class="map-marker" style="left: 37%; top: 30%;">11. B Block</a>
+      <a href="explore.html?start=ncsa" class="map-marker" style="left: 50%; top: 23%;">12. NCSA</a>
+      <a href="explore.html?start=fmc" class="map-marker" style="left: 65%; top: 29%;">13. Fazaia Medical College</a>
+    </div>
+  </div>
+
+  <footer>WalkTheCampus &mdash; Air University Islamabad Virtual Campus Simulator</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

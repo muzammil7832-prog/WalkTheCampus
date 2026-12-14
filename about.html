@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; How to Play | WalkTheCampus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-badge"><img src="images/logo.png" alt="WalkTheCampus — Air University Islamabad" height="52"></span>
+      <div>
+        <span class="brand-title">WalkTheCampus</span>
+        <span class="brand-sub">Air University Islamabad</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore Campus</a></li>
+      <li><a href="locations.html">Find a Place</a></li>
+      <li><a href="map.html">Campus Map</a></li>
+      <li><a href="about.html" class="active">About &amp; How to Play</a></li>
+      <li><span id="navVisitCounter" class="visit-pill">Discovered: 1 / 13</span></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>About WalkTheCampus &amp; How to Play</h1>
+      <p>Learn how to navigate Air University Islamabad in first-person and swap in your own campus photographs.</p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h2>Project Purpose</h2>
+        <p style="color:#5a677d; margin-bottom:12px;">
+          <strong>WalkTheCampus</strong> is an interactive photograph-based first-person campus walking simulator built for Air University Islamabad (Sector E-9).
+        </p>
+        <p style="color:#5a677d;">
+          Explore all 13 campus landmarks effortlessly in any web browser—from FCAI, A &amp; B Blocks, NCSA, and FMC to IAA, Central Library &amp; Auditorium, Sports Complex, and Campus Cafés.
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h2>Mouse &amp; Keyboard Controls</h2>
+        <ul>
+          <li><strong>Click Arrows:</strong> Use <em>Walk Forward</em>, <em>Turn Left</em>, <em>Turn Right</em>, or <em>Turn Back</em> on screen.</li>
+          <li><strong>Keyboard Support:</strong> Press <span class="kbd">W</span> / <span class="kbd">&#8593;</span> to move forward, <span class="kbd">A</span> / <span class="kbd">&#8592;</span> left, <span class="kbd">D</span> / <span class="kbd">&#8594;</span> right, and <span class="kbd">S</span> / <span class="kbd">&#8595;</span> back.</li>
+          <li><strong>Explore Location:</strong> Click the bottom-right button to view building facilities.</li>
+          <li><strong>Mini Map:</strong> Track your live position in the top-right HUD.</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h2>How to Add Your Real Photos</h2>
+        <p style="color:#5a677d; margin-bottom:10px;">
+          Every location already uses a <code>.jpg</code> placeholder inside the <code>images/</code> folder so you do not need to edit any code to swap photos:
+        </p>
+        <ul>
+          <li>Take or save your real Air University photos as <code>.jpg</code> files.</li>
+          <li>Copy them into the <code>images/</code> folder and rename them to match the existing placeholder filenames (<code>entrance.jpg</code>, <code>fcai.jpg</code>, <code>a_block.jpg</code>, <code>b_block.jpg</code>, <code>ncsa.jpg</code>, <code>fmc.jpg</code>, <code>iaa.jpg</code>, <code>library.jpg</code>, <code>main_cafe.jpg</code>, <code>campus_cafe.jpg</code>, <code>admin.jpg</code>, <code>admission.jpg</code>, <code>sports_complex.jpg</code>).</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h2>Air University Islamabad</h2>
+        <p style="color:#5a677d; margin-bottom:10px;">
+          Established in 2002 and located in Sector E-9 near the scenic Margalla Hills, Air University is a federally chartered public sector university known for engineering, computing, AI, aviation, and medical sciences.
+        </p>
+        <a href="explore.html" class="btn btn-primary" style="margin-top:8px;">Launch Campus Simulator</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>WalkTheCampus &mdash; Built with HTML, CSS &amp; Vanilla JavaScript</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
